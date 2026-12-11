@@ -58,6 +58,50 @@ By day I build full stack products at [Condense](https://condense.tech). By nigh
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
+## ✨ Featured projects
+
+<div align="center">
+
+<a href="https://github.com/CiaccoDavide/spectrane"><img src="./showcase/spectrane.gif" alt="Spectrane showcase" width="48%"/></a>
+&nbsp;
+<a href="https://github.com/CiaccoDavide/dsp-synthmorph"><img src="./showcase/dsp-synthmorph.png" alt="Synthmorph" width="48%"/></a>
+
+<a href="https://github.com/CiaccoDavide/spectrane"><b>spectrane</b></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/CiaccoDavide/dsp-synthmorph"><b>dsp-synthmorph</b></a>
+
+<br/><br/>
+
+<a href="https://github.com/CiaccoDavide/f1-countdown-esp32-c6"><img src="./showcase/f1-countdown.gif" alt="Live countdown" width="48%"/></a>
+&nbsp;
+<a href="https://github.com/CiaccoDavide/dsp-spectrogram-shader"><img src="./showcase/dsp-spectrogram-shader.png" alt="Spectromorph" width="48%"/></a>
+
+<a href="https://github.com/CiaccoDavide/f1-countdown-esp32-c6"><b>f1-countdown-esp32-c6</b></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/CiaccoDavide/dsp-spectrogram-shader"><b>dsp-spectrogram-shader</b></a>
+
+<br/><br/>
+
+<a href="https://github.com/CiaccoDavide/mutating-waveform-synth"><img src="./showcase/mutating-waveform-synth.png" alt="Mutating Waveform Synth UI with the Cascade complex formula" width="48%"/></a>
+&nbsp;
+<a href="https://github.com/CiaccoDavide/irregular-grid-splitter"><img src="./showcase/irregular-grid-splitter.gif" alt="Irregular grid splitter demo" width="48%"/></a>
+
+<a href="https://github.com/CiaccoDavide/mutating-waveform-synth"><b>mutating-waveform-synth</b></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/CiaccoDavide/irregular-grid-splitter"><b>irregular-grid-splitter</b></a>
+
+<br/><br/>
+
+<a href="https://github.com/CiaccoDavide/Alchemy-Circles-Generator"><img src="./showcase/alchemy-circles.png" alt="Alchemy Circles Generator" width="48%"/></a>
+&nbsp;
+<a href="https://github.com/CiaccoDavide/forget-me-not-e"><img src="./showcase/forget-me-not-e.png" alt="Forget me not(e) icon" width="128"/></a>
+
+<a href="https://github.com/CiaccoDavide/Alchemy-Circles-Generator"><b>Alchemy-Circles-Generator</b></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/CiaccoDavide/forget-me-not-e"><b>forget-me-not-e</b></a>
+
+</div>
+
 ## 🧪 Things I make
 
 - 🌐 **[ciaccodavi.de](https://ciaccodavi.de)** — my personal site, built with plain HTML, CSS and PHP and **mostly no JavaScript** (even if my work relies on it). Every load generates a new colour palette and pattern from a random seed.
