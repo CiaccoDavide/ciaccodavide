@@ -94,7 +94,7 @@ By day I build full stack products at [Condense](https://condense.tech). By nigh
 
 <a href="https://github.com/CiaccoDavide/Alchemy-Circles-Generator"><img src="./showcase/alchemy-circles.png" alt="Alchemy Circles Generator" width="48%"/></a>
 &nbsp;
-<a href="https://github.com/CiaccoDavide/forget-me-not-e"><img src="./showcase/forget-me-not-e.png" alt="Forget me not(e) icon" width="128"/></a>
+<a href="https://github.com/CiaccoDavide/forget-me-not-e"><img src="./showcase/forget-me-not-e.gif" alt="Forget me not(e): writing a note with a due date, the calendar, a running pomodoro, and the news reader" width="48%"/></a>
 
 <a href="https://github.com/CiaccoDavide/Alchemy-Circles-Generator"><b>Alchemy-Circles-Generator</b></a>
 &nbsp;·&nbsp;
