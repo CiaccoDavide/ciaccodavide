@@ -15,7 +15,7 @@ I make websites, games, shaders, experiments and music.
 
 ---
 
-## ⚡ What I do
+## What I do
 
 By day I build full stack products at [Condense](https://condense.tech). By night I tinker: procedural graphics, small games, synths I write myself.
 
@@ -28,7 +28,7 @@ By day I build full stack products at [Condense](https://condense.tech). By nigh
   Interests:  websites, games, shaders, experiments, music
 ```
 
-## 🧰 Toolbox
+## Toolbox
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -58,7 +58,15 @@ By day I build full stack products at [Condense](https://condense.tech). By nigh
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
-## ✨ Featured projects
+## Things I make
+
+- 🌐 **[ciaccodavi.de](https://ciaccodavi.de)** — my personal site, built with plain HTML, CSS and PHP and **mostly no JavaScript** (even if my work relies on it). Every load generates a new colour palette and pattern from a random seed.
+- 🎮 **[Games](https://ciaccodavi.de/games/)** — prototypes, game jam entries and idle games, mostly in Unity and WebGL.
+- 🌈 **Shaders & generative art** — procedural backgrounds, favicons and palettes, [fxhash](https://www.fxhash.xyz) pieces, [dwitter](https://dwitter.net/u/ciaccodavide) one-liners and a bit of code golf.
+- 🛠️ **[Devlog](https://ciaccodavi.de/devlog/)** — notes on SDL, a custom 3D engine, C++ bitfields, PRNGs and other rabbit holes. (still a work in progress...)
+- 🎛️ **Music** — synths, modular and guitar noodling, ambient jams.
+
+## Featured projects
 
 <div align="center">
 
@@ -102,15 +110,7 @@ By day I build full stack products at [Condense](https://condense.tech). By nigh
 
 </div>
 
-## 🧪 Things I make
-
-- 🌐 **[ciaccodavi.de](https://ciaccodavi.de)** — my personal site, built with plain HTML, CSS and PHP and **mostly no JavaScript** (even if my work relies on it). Every load generates a new colour palette and pattern from a random seed.
-- 🎮 **[Games](https://ciaccodavi.de/games/)** — prototypes, game jam entries and idle games, mostly in Unity and WebGL.
-- 🌈 **Shaders & generative art** — procedural backgrounds, favicons and palettes, [fxhash](https://www.fxhash.xyz) pieces, [dwitter](https://dwitter.net/u/ciaccodavide) one-liners and a bit of code golf.
-- 🛠️ **[Devlog](https://ciaccodavi.de/devlog/)** — notes on SDL, a custom 3D engine, C++ bitfields, PRNGs and other rabbit holes. (still a work in progress...)
-- 🎛️ **Music** — synths, modular and guitar noodling, ambient jams.
-
-## 📬 Elsewhere
+## Elsewhere
 
 [Website](https://ciaccodavi.de) · [Contacts](https://ciaccodavi.de/contacts/) · [LinkedIn](https://www.linkedin.com/in/ciaccodavide/) · [X / Twitter](https://twitter.com/ciaccodavide) · [dwitter](https://dwitter.net/u/ciaccodavide) · [Reddit](https://www.reddit.com/user/forkafork/) · [Steam](https://steamcommunity.com/id/xenomanox/)
 
